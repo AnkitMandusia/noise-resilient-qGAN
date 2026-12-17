@@ -1,0 +1,1 @@
+{"model": "EffSU2_Q-MMD-GAN_R8", "p_error": 0.02, "seed": 43, "epochs": 500, "seconds": 1493, "ws_dist": 0.27344933724608206, "rel_entropy": 0.2407491556385975, "ks_stat": 0.07983074572608989}

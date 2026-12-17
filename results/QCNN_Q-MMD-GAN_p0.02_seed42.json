@@ -1,0 +1,1 @@
+{"model": "QCNN_Q-MMD-GAN", "p_error": 0.02, "seed": 42, "epochs": 500, "seconds": 249, "ws_dist": 0.30486373435250674, "rel_entropy": 0.32332179277877404, "ks_stat": 0.11117597936996232}

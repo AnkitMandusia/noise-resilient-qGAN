@@ -1,0 +1,1 @@
+{"model": "EffSU2_WGAN-GP_R8", "p_error": 0.02, "seed": 42, "epochs": 500, "seconds": 1515, "ws_dist": 0.6053133679189597, "rel_entropy": 0.6157220288264382, "ks_stat": 0.19125410436996235}

@@ -1,0 +1,1 @@
+{"model": "QCNN_WGAN-GP", "p_error": 0.02, "seed": 44, "epochs": 500, "seconds": 264, "ws_dist": 0.44979592332347146, "rel_entropy": 0.6403651541315735, "ks_stat": 0.16586347936996232}
